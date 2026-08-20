@@ -1,16 +1,56 @@
-## Hi there 👋
+# KaraIbr
 
-<!--
-**KaraIbr/KaraIbr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Memorable developer positioning.
 
-Here are some ideas to get you started:
+## Header
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi, I'm **KaraIbr**. This README shares what I'm building, the tools I use, and the work I'm proud of.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=KaraIbr&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/hero?username=KaraIbr&theme=github-dark" alt="KaraIbr hero section" />
+  </picture>
+</p>
+## Skills
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=KaraIbr&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/stack?username=KaraIbr&theme=github-dark" alt="KaraIbr stack section" />
+  </picture>
+</p>
+## GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=KaraIbr&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/stats?username=KaraIbr&theme=github-dark" alt="KaraIbr stats section" />
+  </picture>
+</p>
+## Projects
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=KaraIbr&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/projects?username=KaraIbr&theme=github-dark" alt="KaraIbr projects section" />
+  </picture>
+</p>
+## Heatmap
+
+## About Me
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/about?username=KaraIbr&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/about?username=KaraIbr&theme=github-dark" alt="KaraIbr about section" />
+  </picture>
+</p>
+## Connect
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=KaraIbr&theme=github-dark&mode=light" />
+    <img src="https://www.gitskins.com/api/section/social?username=KaraIbr&theme=github-dark" alt="KaraIbr social section" />
+  </picture>
+</p>
